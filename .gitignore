@@ -1,0 +1,16 @@
+# compilate / build
+*.class
+*.o
+*.exe
+bin/
+obj/
+build/
+out/
+target/
+__pycache__/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml

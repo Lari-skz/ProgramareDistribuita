@@ -41,7 +41,7 @@ class PalindromeChecker:
             if self.is_palindrome(word):
                 print(f'"{word}" ESTE palindrom.')
             else:
-                print(f'"{word}" NU este palindrom.')
+                print(f'"{word}" NU ESTE palindrom.')
 
             if not self.wants_to_continue():
                 print("La revedere!")

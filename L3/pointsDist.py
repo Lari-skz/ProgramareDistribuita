@@ -12,15 +12,15 @@ class DistanceCalculator:
         dy = y2 - y1
         return math.sqrt(dx ** 2 + dy ** 2)  # ** inseamna putere
 
-    # Cere un numar pana cand userul scrie unul valid (accepta si 7,6)
+    # Cere un numar intreg pana cand userul scrie unul valid
     def read_number(self, message):
         while True:
-            text = input(message).strip().replace(",", ".")  # "7,6" -> "7.6"
-            # Daca float() nu poate converti textul, sarim la "except"
+            text = input(message).strip()
+            # Daca int() nu poate converti textul, sarim la "except"
             try:
-                return float(text)
+                return int(text)
             except ValueError:
-                print("Trebuie sa introduci un numar (ex: 7.6 sau 7,6). Incearca din nou.")
+                print("Trebuie sa introduci un numar intreg (ex: 3 sau -5). Incearca din nou.")
 
     # Returneaza True pentru "y" si False pentru "n"
     def wants_to_continue(self):
